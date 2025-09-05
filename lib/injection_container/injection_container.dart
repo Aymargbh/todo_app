@@ -45,8 +45,6 @@ Future<void> init() async {
     () => TodoRemoteDataSourceImpl(client: sl()),
   );
 
-  //! Core
-
   //! External
   sl.registerLazySingleton(() => http.Client());
 }

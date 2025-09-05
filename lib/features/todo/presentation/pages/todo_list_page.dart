@@ -9,7 +9,7 @@ import '../bloc/todo_state.dart';
 import '../widgets/todo_card.dart';
 
 class TodoListPage extends StatefulWidget {
-  const TodoListPage({Key? key}) : super(key: key);
+  const TodoListPage({super.key});
 
   @override
   State<TodoListPage> createState() => _TodoListPageState();
